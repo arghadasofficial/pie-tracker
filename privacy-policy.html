@@ -28,12 +28,12 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <header><div>PIE Tracker</div></header>
 <main>
 <h1>Privacy Policy</h1>
-<p>Effective date: 30 November 2026</p>
+<p>Effective date: 2 December 2026</p>
 <p>This is the privacy policy of the Android app PIE Tracker: Income &amp; Expense (package name argha.tools.pietracker), called "PIE Tracker" or "the app" below. It is published by Scriptintech ("we", "us").</p>
 <h2>In short</h2>
 <ul>
 <li>PIE Tracker does not collect, share or sell your data.</li>
-<li>Everything you enter stays on your phone. We have no server and cannot see it.</li>
+<li>Everything you enter stays on your phone, unless you export it yourself. If you put a widget on your home screen, some of it is shown there. We have no server and cannot see it.</li>
 <li>The app does not have the permission to use the internet.</li>
 <li>There is no sign-in, no advertising, no analytics and no tracking.</li>
 </ul>
@@ -43,29 +43,51 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <li>Accounts: the name, the currency you choose, and the time it was added.</li>
 <li>Transactions: the amount, category, date, note and account, and the time it was added.</li>
 <li>Categories: the name, icon, type and which accounts can use it.</li>
-<li>Settings: your default currency, your theme, the account you opened last, and that the welcome was shown. On Android 12 and newer, Android also remembers the theme for the app.</li>
+<li>Transfers: the amount, both accounts, date and note, and the time it was added.</li>
+<li>Budgets: the amount, the account and the category.</li>
+<li>Repeating entries: the amount, category, note and account, the date of the first one and of the last one, how often it comes, until when, how many dates are done, and the time it was added. Every transaction that belongs to one keeps its number.</li>
+<li>App lock, if you switch it on: a scrambled form of your passcode (a salted hash) instead of the passcode itself, how many digits it has, whether fingerprint or face may be used, how many wrong passcodes were typed, until when no further one can be tried, how soon it locks again, and when you last left the app while it was unlocked.</li>
+<li>Widgets, if you put some on your home screen: which account, or all accounts of which currency, each of them shows, its colors and its transparency.</li>
+<li>Settings: your default currency, your theme, the account you opened last, and that the welcome was shown. If you set a reminder, how often, at what time and on which day it comes, and when it was set or came last. For every account, its time periods, whether and how its balance is carried forward, whether and for what it uses budgets, and whether lists show your notes instead of the categories. On Android 12 and newer, Android also remembers the theme for the app.</li>
 </ul>
-<p>An account in PIE Tracker is only a list of your own income and expenses. It is not a login and not a bank account. You do not have to give your name, email address, phone number or any bank details. Notes are free text, so please do not write anything there that you do not want to keep on your phone.</p>
+<p>An account in PIE Tracker is only a list of your own income, expenses and transfers. It is not a login and not a bank account, and a transfer only notes down that you moved money yourself. You do not have to give your name, email address, phone number or any bank details. Notes are free text, so please do not write anything there that you do not want to keep on your phone.</p>
 <p>Numbers you type into the calculators are used only to show the result and do not become part of your data. While you are typing something in the app, Android may keep it for a while, so that it is still there when you come back to the app.</p>
 <h2>How it is used</h2>
-<p>The app uses what you enter only on your phone, to show your lists, totals, charts and reports. It does not use it for anything else and does not send it to anyone.</p>
+<p>The app uses what you enter only on your phone, to show your lists, totals, budgets, charts and reports, to add what repeats, to show your widgets, to remind you and to lock the app if you want that, and to export a list when you ask for it. It does not use it for anything else. Apart from what it hands over for widgets (see below) and what you export, it gives it to nobody.</p>
+<h2>Reminder, repeating entries and widgets</h2>
+<p>These work while the app is not open, and all of it happens on your phone.</p>
+<p>If you set a reminder, Android wakes the app at that time, and the app shows a notification. It contains only a title and a question that remind you, and never an amount, a name or a note.</p>
+<p>Android also wakes the app when a new day begins, when the phone was switched on, when the app was updated and when the clock or the time zone was changed. The app then adds what repeats and is due, sets the reminder again, and draws your widgets anew. If you have widgets, Android wakes it for them a few times a day too.</p>
+<p>If you put a widget on your home screen, the app hands over what the widget shows: the name of the account (or "All accounts" with the currency), the period, the balance, the income and the expense. Android and the app that draws your home screen receive it and show it there. If your home screen is an app by somebody else, that app handles what it receives under its own privacy policy. Everybody who sees your home screen can read it, also while the app is locked. The app asks Android not to offer its widgets for the lock screen, which Android 16 and newer understand. If you do not want any of that, do not add a widget, or take it away again.</p>
+<p>For its list of widgets, Android 15 and newer also receive a picture of the widget from the app, even if you add none. Nothing on it is yours: the name and the amounts are made up, and the currency is that of your phone's region, or the Indian rupee if the app does not have that one.</p>
+<h2>Export</h2>
+<p>On the Transactions page you can export a list. The app then writes what the list shows into a PDF or CSV file: the account, the dates, categories, amounts and notes, and in a PDF also the period and what you searched for. The name that it suggests for the file says the account, the period, the tab, the category and what you searched for. You can change it. You choose the place in the file window of your phone, and the app only gets access to the one file that you create or choose there. A file that is already there is replaced. The app looks whether the file is empty, writes the list into it, and takes it away again if it was left empty or the writing failed. From then on the file is outside the app: the app lock does not protect it, and deleting something in the app does not delete it. If you choose a place that belongs to another app or an online storage, that service handles the file under its own privacy policy.</p>
 <h2>What the app does not access</h2>
-<p>The app does not ask you for any permission. It does not access your contacts, location, camera, microphone, photos, files, messages, calls, bank accounts, payment apps, device identifiers or advertising ID.</p>
+<p>The app asks you for only one permission: to show notifications. It asks on Android 13 and newer, and only when you set a reminder. You can refuse it, or take it back in the settings of your phone, and everything else works as before. Two more are given to it by Android without asking: to let Android check your fingerprint or face, if you switch that on for the app lock, and to be told when the phone was switched on, so that what repeats is added, the reminder is set again and your widgets are drawn anew. (Android's list can also show one that the app has only for itself and that gives it no access to anything.)</p>
+<p>Android checks your fingerprint or face itself. It only tells the app whether fingerprint or face can be used, and whether a check succeeded or why it did not. If you forget your passcode, Android tells the app whether your phone has a screen lock, and checks it in the same way. The app never receives your fingerprint, your face, or the PIN, pattern or password of your phone.</p>
+<p>It does not access your contacts, location, camera, microphone, photos, messages, calls, bank accounts, payment apps, device identifiers or advertising ID. Of your files it only gets at the one that you create or choose when you export a list.</p>
 <h2>Sharing</h2>
 <p>We do not share any data with anyone, because we do not receive any. The app contains no advertising and no analytics software. The open-source libraries in the app work on your phone, and without the internet permission they cannot send anything either. They are listed in the app under Settings, Open-source licenses.</p>
 <h2>Links</h2>
 <p>On the About page you can open the developer's page on GitHub. It opens in your browser, outside the app, and only when you tap it. The app sends nothing along. What GitHub does there is described in GitHub's own privacy policy.</p>
 <h2>Google Play</h2>
-<p>PIE Tracker is distributed through Google Play. When you install or update an app, Google handles that under its own privacy policy. Depending on the settings of your device, Google may also give developers statistics, crash reports and performance reports about their apps. These come from Google and Android, not from the app, and the app adds none of your accounts, transactions or notes to them. Ratings and reviews you write on Google Play are public. Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>PIE Tracker is distributed through Google Play. When you install or update an app, Google handles that under its own privacy policy. Depending on the settings of your device, Google may also give developers statistics, crash reports and performance reports about their apps. These come from Google and Android, not from the app, and the app adds nothing that you entered to them. Ratings and reviews you write on Google Play are public. Google's privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <h2>How your data is protected</h2>
-<p>Android keeps the app's storage separate, so that other apps normally cannot read it. The app does not add a password of its own: anyone who can unlock your phone can open the app. Please protect your phone with a screen lock.</p>
+<p>Android keeps the app's storage separate, so that other apps normally cannot read it. Anyone who can unlock your phone can open the app, unless you switch on the app lock in the settings. Then the app asks for a passcode, or for your fingerprint or face if you allow that, unless you come back within the time you chose under Lock again (one minute, if you choose nothing). After the phone restarts, it always asks. Whoever knows the PIN, pattern or password of your phone can remove a forgotten passcode, and so get into the app too. The app lock hides your data from others who use your phone, but it does not encrypt it, and it does not hide what your widgets show. Please also protect your phone with a screen lock.</p>
 <h2>How long data is kept, and how to delete it</h2>
 <p>Your data stays on your phone until you delete it. We keep no copy.</p>
 <ul>
 <li>One transaction: open it and tap the delete icon.</li>
-<li>A category: open it on the Categories page and tap the delete icon. This is possible when no transaction uses it.</li>
-<li>An account: Settings, Accounts, delete icon. This is possible when it has no transactions and is not your only account.</li>
-<li>Everything: in your phone's settings open Apps, PIE Tracker, Storage, and clear the data, or uninstall the app.</li>
+<li>One transfer: open it on the Transactions page, in the tab All or Transfers, and tap the delete icon.</li>
+<li>A repeating entry: Settings, Repeating entries, open it and tap the delete icon. The transactions that it added stay until you delete them.</li>
+<li>One budget: Settings, Budget mode, tap the account below Budgets (shown while Budget mode is on), open the budget and tap Remove. If you do not see it because you plan something else now, choose Both first.</li>
+<li>The reminder: Settings, Reminder, Never. The time and the day stay saved for the next time.</li>
+<li>A widget: take it away from your home screen. Its settings are deleted with it.</li>
+<li>The passcode: Settings, switch off App lock.</li>
+<li>A category: open it on the Categories page and tap the delete icon. This is possible when no transaction and no repeating entry uses it. Its budgets are deleted with it.</li>
+<li>An account: Settings, Accounts, delete icon. This is possible when it has no transactions, no transfers and no repeating entries, and is not your only account. Its local categories, its budgets and its settings are deleted with it.</li>
+<li>An exported file: delete it where you saved it. The app does not keep a copy and does not know where it is.</li>
+<li>Everything: in your phone's settings open Apps, PIE Tracker, Storage, and clear the data, or uninstall the app. If you only clear the data, take your widgets away too: until the app runs again, they can go on showing what they showed last.</li>
 </ul>
 <p>Deleted data cannot be brought back, neither by you nor by us.</p>
 <h2>Backup and a new phone</h2>
@@ -73,7 +95,7 @@ footer { color:var(--muted); font-size:14px; padding-top:24px; padding-bottom:48
 <h2>Children</h2>
 <p>PIE Tracker is meant for adults aged 18 and over and is not directed at children. It does not collect data from anyone, including children.</p>
 <h2>Your rights</h2>
-<p>Privacy laws may give you the right to see, correct, delete or receive your personal data. As we hold no data about you, there is nothing that we could show, correct, delete or send. You can see, correct and delete everything yourself in the app.</p>
+<p>Privacy laws may give you the right to see, correct, delete or receive your personal data. As we hold no data about you, there is nothing that we could show, correct, delete or send. You can see, correct and delete what you entered yourself in the app, and delete everything in the settings of your phone, as described above.</p>
 <h2>Changes to this policy</h2>
 <p>If the app changes in a way that affects your privacy, this policy will be updated before that version is released, and the date above will change. Important changes are also mentioned in the app under Settings, What's new.</p>
 <h2>Contact</h2>
